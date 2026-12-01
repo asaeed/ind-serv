@@ -42,8 +42,8 @@ module.exports = {
     path: path.resolve(__dirname, 'dist'),
     clean: true,
     // itch.io serves from a sandboxed directory (relative paths); production serves
-    // from the custom domain root (indenturedgame.com); dev keeps the project path
-    publicPath: process.env.ITCH_BUILD ? './' : devMode ? '/ind-serv/' : '/',
+    // from the custom domain root (indenturedgame.com), and dev serves from the root too
+    publicPath: process.env.ITCH_BUILD ? './' : '/',
   },
   optimization: {
     runtimeChunk: 'single',
